@@ -1,0 +1,95 @@
+<div class="hero">
+  <div class="background"></div>
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Building the Future, Restoring the Past</h1>
+    <p>3 Enterprises delivers quality construction and interior design solutions with passion, technology, and precision.</p>
+    <button routerLink="/services">Know Our Services</button>
+  </div>
+</div>
+
+<!-- About Section -->
+<section class="about-home">
+  <div class="about-content">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>
+        At Shree Enterprises, we don’t just build structures — we build trust. 
+        With years of experience in construction and interior design, our mission is to craft 
+        spaces that are functional, elegant, and built to last.
+      </p>
+      <p>
+        Whether it’s a commercial complex or a dream home, we use innovation, teamwork, 
+        and technology to bring architectural excellence to every project we touch.
+      </p>
+      <button routerLink="/about">Learn More</button>
+    </div>
+    <div class="about-image">
+      <img src="../../../assets/about-baner.jpg" alt="Construction Team at Work">
+      <div class="about-overlay"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Highlights Section -->
+<section class="highlights">
+  <h2>Why Choose Us?</h2>
+  <div class="features">
+    <div class="feature">
+      <img src="../../../assets/top-quality.jpg" alt="Quality">
+      <h3>Top-class Quality</h3>
+      <p>We use reliable materials and advanced methods for long-lasting strength and style.</p>
+    </div>
+    <div class="feature">
+      <img src="../../../assets/creative-design.webp" alt="Design">
+      <h3>Creative Design</h3>
+      <p>Our interior experts ensure each space enhances comfort, beauty, and utility.</p>
+    </div>
+    <div class="feature">
+      <img src="../../../assets/full-support.png" alt="Support">
+      <h3>Full Project Support</h3>
+      <p>From concept to completion, we offer professional consulting and site supervision.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section class="projects">
+  <h2>Recent Projects</h2>
+  <div class="project-gallery">
+    <div class="project" *ngFor="let item of [1,2,3,4,5,6]">
+      <img src="../../../assets/project{{item}}.jpeg" alt="Project {{item}}">
+      <div class="desc">
+        <h4>Modern Residential Design</h4>
+        <p>Elegant interiors with contemporary finishing and open-space concepts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="reviews">
+    <div class="review">
+      <p>"3 Enterprises built our dream home. They handled everything with care and precision!"</p>
+      <span>- Asha Mehta</span>
+    </div>
+    <div class="review">
+      <p>"Excellent design team with an eye for modern interiors. Totally recommend them!"</p>
+      <span>- Rohit Gupta</span>
+    </div>
+    <div class="review">
+      <p>"From structure to finish, every detail exceeded expectations. Great professionals!"</p>
+      <span>- Neeraj Singh</span>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta">
+  <h2>Ready to Build Your Dream?</h2>
+  <p>Contact us today for a free consultation and turn your ideas into reality.</p>
+  <button routerLink="/contact">Get in Touch</button>
+</section>

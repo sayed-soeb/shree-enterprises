@@ -1,0 +1,155 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0c1b33;
+  padding: 15px 40px;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+
+/* Logo container */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.logo-text {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #ff6f91, #ff9671, #ffc75f, #f9f871);
+  background-size: 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 7s linear infinite;
+  transition: transform 0.3s ease;
+}
+
+.logo-text:hover {
+  transform: scale(1.1);
+}
+
+.tagline {
+  font-size: 12px;
+  color: #ffd580;
+  font-weight: 600;
+  margin-top: 3px;
+  opacity: 0;
+  animation: fadeInTagline 2s forwards 1s;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes fadeInTagline {
+  to { opacity: 1; }
+}
+
+/* Menu styles */
+ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+}
+
+ul li {
+  margin: 0 15px;
+}
+
+ul a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+ul a:hover {
+  color: #ffb347;
+}
+
+ul a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffb347;
+  transition: width 0.3s ease;
+}
+
+ul a:hover::after {
+  width: 100%;
+}
+
+/* Mobile responsiveness */
+.toggle {
+  display: none;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+@media (max-width: 768px) {
+  ul {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    flex-direction: column;
+    background: #1e2a47;
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 11;
+  }
+
+  ul.active {
+    display: flex;
+  }
+
+  ul li {
+    text-align: center;
+    padding: 12px;
+  }
+
+  .toggle {
+    display: block;
+  }
+}
+/* Light color logo */
+.logo-text {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #f0f4f8;  /* Light color on dark background */
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo-text:hover {
+  transform: scale(1.1);
+}
+
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 240px; } /* Adjust width by actual text length */
+}
+
+.tagline {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a8d0ff;
+  white-space: nowrap;
+  border-right: 3px solid #a8d0ff;
+  padding-right: 5px;
+}
+
+

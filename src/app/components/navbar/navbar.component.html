@@ -1,0 +1,14 @@
+<nav class="navbar">
+  <div class="logo-container">
+  <span class="logo-text">Shree Enterprises</span>
+  <span class="tagline">{{ typedTagline }}</span>
+</div>
+
+
+  <ul [class.active]="menuOpen">
+    <li><a routerLink="/">Home</a></li>
+    <li><a routerLink="/about">About</a></li>
+    <li><a routerLink="/services">Services</a></li>
+  </ul>
+  <div class="toggle" (click)="toggleMenu()">☰</div>
+</nav>
